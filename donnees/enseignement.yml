@@ -1,7 +1,9 @@
 # =====================================================================
 #  ENSEIGNEMENT
 #  Pour ajouter un cours : copiez un bloc "- intitule:" et modifiez-le.
-#  heures   : volume horaire (ex. "36 h"), laisser "" s'il n'est pas connu
+#  heures   : volume horaire (ex. "36 h"), laisser "" s'il n'est pas connu.
+#             Si le texte contient des mots, donnez les deux langues :
+#             heures: {fr: "20 h par cours", en: "20 hours per course"}
 #  supports : liste de fichiers à télécharger. Déposez d'abord le PDF dans
 #             le dossier assets/cours/, puis indiquez son nom ici, par ex. :
 #               supports:
@@ -10,6 +12,28 @@
 # =====================================================================
 
 universite:
+  - intitule:
+      fr: "Cryptographie"
+      en: "Cryptography"
+    niveau:
+      fr: "Master 2 MAI, option Modélisation et Calcul Scientifique (semestre 4)"
+      en: "MSc year 2, Modelling and Scientific Computing (semester 4)"
+    etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
+    annee: "2023–2026"
+    heures: {fr: "20 h par promotion", en: "20 hours per cohort"}
+    supports: []
+
+  - intitule:
+      fr: "Cryptographie 1"
+      en: "Cryptography 1"
+    niveau:
+      fr: "Licence 1 SIMAC, Sciences Informatiques et Mathématiques pour la Cybersécurité (semestre 2)"
+      en: "BSc year 1, Computer Science and Mathematics for Cybersecurity (SIMAC, semester 2)"
+    etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
+    annee: "2024–2025"
+    heures: {fr: "100 h (5 groupes) en 2024 ; 60 h (3 groupes) en 2025", en: "100 hours (5 groups) in 2024; 60 hours (3 groups) in 2025"}
+    supports: []
+
   - intitule:
       fr: "Algèbre linéaire"
       en: "Linear algebra"
@@ -22,25 +46,25 @@ universite:
     supports: []
 
   - intitule:
-      fr: "Algèbre"
-      en: "Algebra"
+      fr: "Algèbre 1 et Algèbre 2"
+      en: "Algebra 1 and Algebra 2"
     niveau:
-      fr: "Licence 1 MASN"
-      en: "1st year BSc, MASN"
+      fr: "Licence 1 SIMAC (semestres 1 et 2)"
+      en: "BSc year 1, SIMAC (semesters 1 and 2)"
     etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
     annee: "2024"
-    heures: ""
+    heures: {fr: "20 h par cours", en: "20 hours per course"}
     supports: []
 
   - intitule:
       fr: "Géométrie"
       en: "Geometry"
     niveau:
-      fr: "Licence"
-      en: "BSc"
+      fr: "Licence 3 MAI, option Mathématiques (semestre 5)"
+      en: "BSc year 3, Mathematics (semester 5)"
     etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
-    annee: "2024"
-    heures: ""
+    annee: "2023–2024"
+    heures: "20 h"
     supports: []
 
   - intitule:
@@ -92,8 +116,10 @@ encadrement:
     en: "Main supervisor of Master's theses, MSc Modelling and Scientific Computing, UVS / UN-CHK (2021–2023), including one thesis in cryptography defended in 2023."
   - fr: "Encadrant principal de mémoires de Licence 3 TDSI, UCAD (2017–2019)."
     en: "Main supervisor of 3rd-year BSc projects, TDSI, UCAD (2017–2019)."
-  - fr: "Membre de jurys de soutenance : Licence TDSI (UCAD) et Master de Mathématiques (UVS), 2018–2021."
-    en: "Thesis committee member: BSc TDSI (UCAD) and MSc in Mathematics (UVS), 2018–2021."
+  - fr: "Encadrement de mémoires de Licence 3 MAI, UN-CHK (2024–2025), dont un sujet sur les codes linéaires."
+    en: "Supervision of 3rd-year BSc projects, MAI, UN-CHK (2024–2025), including one on linear codes."
+  - fr: "Membre de jurys de soutenance : Licence TDSI (UCAD), Master de Mathématiques (UVS) et Master Modélisation et Calcul Scientifique (UN-CHK), 2018–2024."
+    en: "Thesis committee member: BSc TDSI (UCAD), MSc in Mathematics (UVS) and MSc Modelling and Scientific Computing (UN-CHK), 2018–2024."
 
 secondaire:
   - poste:

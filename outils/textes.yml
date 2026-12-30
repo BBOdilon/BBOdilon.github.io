@@ -42,5 +42,5 @@ t:
   maj:             {fr: "Dernière mise à jour", en: "Last updated"}
   autre_langue:    {fr: "English", en: "Français"}
   menu_bouton:     {fr: "Menu", en: "Menu"}
-  enseignement_note: {fr: "Enseignant de mathématiques depuis plus de dix ans, à l'université (en présentiel et à distance) et au lycée.", en: "Teaching mathematics for more than ten years, at university (on site and online) and in secondary school."}
+  enseignement_note: {fr: "Enseignant de mathématiques depuis plus de dix ans, à l'université (en présentiel et à distance) et au lycée. Tuteur à l'UN-CHK depuis 2017, avec un volume annuel de 240 h en 2023–2024.", en: "Teaching mathematics for more than ten years, at university (on site and online) and in secondary school. Tutor at UN-CHK since 2017, with an annual load of 240 hours in 2023–2024."}
   recherche_intro_titre: {fr: "La cryptographie post-quantique, en bref", en: "Post-quantum cryptography in short"}
