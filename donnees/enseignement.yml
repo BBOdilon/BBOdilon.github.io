@@ -35,14 +35,14 @@ universite:
     supports: []
 
   - intitule:
-      fr: "Algèbre linéaire"
-      en: "Linear algebra"
+      fr: "Algèbre linéaire 1"
+      en: "Linear algebra 1"
     niveau:
-      fr: "Licence Génétique moléculaire et Bioinformatique"
-      en: "BSc Molecular Genetics and Bioinformatics"
+      fr: "Licence 1 Génétique moléculaire et Bioinformatique (GMBIO)"
+      en: "BSc year 1, Molecular Genetics and Bioinformatics (GMBIO)"
     etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
     annee: "2025–2027"
-    heures: "36 h"
+    heures: {fr: "36 h par cohorte", en: "36 hours per cohort"}
     supports: []
 
   - intitule:
@@ -65,6 +65,17 @@ universite:
     etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
     annee: "2023–2024"
     heures: "20 h"
+    supports: []
+
+  - intitule:
+      fr: "Codes et cryptographie (cours et travaux dirigés)"
+      en: "Codes and cryptography (lectures and tutorials)"
+    niveau:
+      fr: "Licence 3 Transmission de Données et Sécurité de l'Information (TDSI)"
+      en: "BSc year 3, Data Transmission and Information Security (TDSI)"
+    etablissement: "Université Cheikh Anta Diop (UCAD), Faculté des Sciences et Techniques, Dakar"
+    annee: "2024–2026"
+    heures: {fr: "25 h par an (12,5 h de cours, 12,5 h de TD)", en: "25 hours per year (12.5 h lectures, 12.5 h tutorials)"}
     supports: []
 
   - intitule:
