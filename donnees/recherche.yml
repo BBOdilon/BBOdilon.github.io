@@ -1,0 +1,94 @@
+# =====================================================================
+#  RECHERCHE : thèmes expliqués simplement (page Recherche)
+#  "publications" : numéros des articles concernés dans publications.yml
+#  (1 = le premier de la liste).
+# =====================================================================
+
+introduction:
+  fr: >-
+    Un ordinateur quantique suffisamment puissant casserait RSA et les courbes
+    elliptiques, qui protègent aujourd'hui nos communications. La cryptographie
+    post-quantique cherche des méthodes qui résistent à de telles machines. Je
+    travaille sur l'une des plus anciennes et des mieux étudiées : la cryptographie
+    fondée sur les codes correcteurs d'erreurs, dont la sécurité repose sur la
+    difficulté de décoder un code linéaire quelconque.
+  en: >-
+    A sufficiently powerful quantum computer would break RSA and elliptic curves,
+    which protect most of today's communications. Post-quantum cryptography looks
+    for methods that resist such machines. I work on one of the oldest and best
+    studied families: code-based cryptography, whose security relies on the
+    hardness of decoding a random linear code.
+
+themes:
+  - titre:
+      fr: "DAGS : des clés plus petites grâce aux codes dyadiques"
+      en: "DAGS: smaller keys with dyadic codes"
+    texte:
+      fr: >-
+        Le principal défaut des schémas à base de codes est la taille de leurs clés
+        publiques, souvent plusieurs centaines de kilo-octets. DAGS est un mécanisme
+        d'encapsulation de clés qui utilise des codes de Srivastava généralisés
+        quasi-dyadiques : une matrice entière se décrit par quelques lignes, ce qui
+        réduit fortement la taille des clés. DAGS a été soumis au processus de
+        standardisation post-quantique du NIST en 2017, puis révisé en 2019 pour
+        résister aux attaques algébriques publiées entre-temps.
+      en: >-
+        The main drawback of code-based schemes is the size of their public keys,
+        often several hundred kilobytes. DAGS is a key encapsulation mechanism based
+        on quasi-dyadic generalized Srivastava codes: a whole matrix is described by
+        a few rows, which greatly reduces key sizes. DAGS was submitted to the NIST
+        post-quantum standardization process in 2017, then revised in 2019 to resist
+        the algebraic attacks published in the meantime.
+    publications: [4, 5, 6]
+
+  - titre:
+      fr: "McEliece et les codes de Goppa structurés"
+      en: "McEliece and structured Goppa codes"
+    texte:
+      fr: >-
+        Le cryptosystème de McEliece, proposé en 1978, n'a jamais été cassé dans sa
+        version originale fondée sur les codes de Goppa. J'étudie des variantes qui
+        utilisent des codes de Goppa quasi-centrosymétriques pour réduire la taille
+        des clés, ainsi que leur implémentation efficace. La difficulté est de garder
+        une structure assez forte pour compresser les clés, mais pas au point d'aider
+        un attaquant.
+      en: >-
+        The McEliece cryptosystem, proposed in 1978, has never been broken in its
+        original version based on Goppa codes. I study variants that use
+        quasi-centrosymmetric Goppa codes to reduce key sizes, together with their
+        efficient implementation. The challenge is to keep enough structure to
+        compress the keys, without giving an advantage to an attacker.
+    publications: [1]
+
+  - titre:
+      fr: "Schémas d'identification et authentification pour l'Internet des objets"
+      en: "Identification schemes and authentication for the Internet of Things"
+    texte:
+      fr: >-
+        Un schéma d'identification permet de prouver qu'on connaît un secret sans le
+        révéler. Notre variante quasi-dyadique du schéma de Girault réduit d'environ
+        80 % la quantité de données échangées, ce qui la rend adaptée aux appareils
+        peu puissants. Dans le même esprit, nous avons proposé un protocole
+        d'authentification à base de codes qui protège la vie privée des objets
+        connectés.
+      en: >-
+        An identification scheme lets someone prove that they know a secret without
+        revealing it. Our quasi-dyadic variant of Girault's scheme reduces the amount
+        of exchanged data by about 80%, which makes it suitable for low-power devices.
+        In the same spirit, we proposed a code-based authentication protocol that
+        preserves the privacy of connected devices.
+    publications: [2, 3]
+
+  - titre:
+      fr: "Travaux en cours"
+      en: "Ongoing work"
+    texte:
+      fr: >-
+        Finalisation de ma thèse de doctorat et implémentation de ces protocoles sur
+        microcontrôleur (ARM Cortex-M), pour mesurer leur coût réel sur des appareils
+        embarqués.
+      en: >-
+        Completing my PhD thesis and implementing these protocols on a
+        microcontroller (ARM Cortex-M), to measure their actual cost on embedded
+        devices.
+    publications: []

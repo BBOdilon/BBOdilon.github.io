@@ -1,0 +1,118 @@
+# =====================================================================
+#  ENSEIGNEMENT
+#  Pour ajouter un cours : copiez un bloc "- intitule:" et modifiez-le.
+#  heures   : volume horaire (ex. "36 h"), laisser "" s'il n'est pas connu
+#  supports : liste de fichiers à télécharger. Déposez d'abord le PDF dans
+#             le dossier assets/cours/, puis indiquez son nom ici, par ex. :
+#               supports:
+#                 - nom: "Polycopié d'algèbre linéaire"
+#                   fichier: "assets/cours/algebre_lineaire.pdf"
+# =====================================================================
+
+universite:
+  - intitule:
+      fr: "Algèbre linéaire"
+      en: "Linear algebra"
+    niveau:
+      fr: "Licence Génétique moléculaire et Bioinformatique"
+      en: "BSc Molecular Genetics and Bioinformatics"
+    etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
+    annee: "2025–2027"
+    heures: "36 h"
+    supports: []
+
+  - intitule:
+      fr: "Algèbre"
+      en: "Algebra"
+    niveau:
+      fr: "Licence 1 MASN"
+      en: "1st year BSc, MASN"
+    etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
+    annee: "2024"
+    heures: ""
+    supports: []
+
+  - intitule:
+      fr: "Géométrie"
+      en: "Geometry"
+    niveau:
+      fr: "Licence"
+      en: "BSc"
+    etablissement: "Université Numérique Cheikh Hamidou Kane (UN-CHK), Dakar"
+    annee: "2024"
+    heures: ""
+    supports: []
+
+  - intitule:
+      fr: "Algèbre et statistiques (cours et travaux dirigés)"
+      en: "Algebra and statistics (lectures and tutorials)"
+    niveau:
+      fr: "Licences de la Faculté des Sciences et Techniques"
+      en: "BSc programmes, Faculty of Science and Technology"
+    etablissement: "Université Cheikh Anta Diop (UCAD), Dakar"
+    annee: "2023–2026"
+    heures: ""
+    supports: []
+
+  - intitule:
+      fr: "Conception d'un cours de cryptographie en ligne"
+      en: "Design of an online cryptography course"
+    niveau:
+      fr: "Formation en ligne"
+      en: "Online programme"
+    etablissement: "Université Virtuelle du Sénégal (UVS, actuelle UN-CHK)"
+    annee: "2020"
+    heures: ""
+    supports: []
+
+  - intitule:
+      fr: "Logique mathématique"
+      en: "Mathematical logic"
+    niveau:
+      fr: "Licence"
+      en: "BSc"
+    etablissement: "Université Virtuelle du Sénégal (UVS, actuelle UN-CHK)"
+    annee: "2019"
+    heures: ""
+    supports: []
+
+  - intitule:
+      fr: "Théorie des codes correcteurs d'erreurs"
+      en: "Error-correcting codes"
+    niveau:
+      fr: "Licence 3 Transmission de Données et Sécurité de l'Information (TDSI)"
+      en: "3rd year BSc, Data Transmission and Information Security (TDSI)"
+    etablissement: "Université Cheikh Anta Diop (UCAD), Dakar"
+    annee: "2015–2019"
+    heures: ""
+    supports: []
+
+encadrement:
+  - fr: "Encadrant principal de mémoires de Master 2, Master Modélisation et Calcul Scientifique, UVS / UN-CHK (2021–2023), dont un mémoire en cryptographie soutenu en 2023."
+    en: "Main supervisor of Master's theses, MSc Modelling and Scientific Computing, UVS / UN-CHK (2021–2023), including one thesis in cryptography defended in 2023."
+  - fr: "Encadrant principal de mémoires de Licence 3 TDSI, UCAD (2017–2019)."
+    en: "Main supervisor of 3rd-year BSc projects, TDSI, UCAD (2017–2019)."
+  - fr: "Membre de jurys de soutenance : Licence TDSI (UCAD) et Master de Mathématiques (UVS), 2018–2021."
+    en: "Thesis committee member: BSc TDSI (UCAD) and MSc in Mathematics (UVS), 2018–2021."
+
+secondaire:
+  - poste:
+      fr: "Professeur de mathématiques"
+      en: "Mathematics teacher"
+    etablissement: "Lycée Français d'Abatta, Abidjan (réseau AEFE)"
+    annee: "2026–"
+  - poste:
+      fr: "Professeur de mathématiques et NSI (spécialités de 1re et Terminale)"
+      en: "Mathematics and computer science teacher (upper secondary)"
+    etablissement: "Institution Sainte Jeanne d'Arc, Dakar (réseau AEFE)"
+    annee: "2024–2026"
+  - poste:
+      fr: "Professeur de mathématiques et SNT"
+      en: "Mathematics and digital science teacher"
+    etablissement: "Groupe Scolaire Les Angelos, Bamako"
+    annee: "2023–2024"
+  - poste:
+      fr: "Professeur de mathématiques et SNT (collège)"
+      en: "Mathematics and digital science teacher (lower secondary)"
+    etablissement: "Institution Sainte Jeanne d'Arc, Dakar (réseau AEFE)"
+    annee: "2020–2023"

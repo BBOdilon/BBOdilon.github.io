@@ -1,0 +1,46 @@
+# Libellés de l'interface (menus, titres). Vous n'avez normalement pas à
+# modifier ce fichier.
+menu:
+  - {cle: accueil,      fr: "Accueil",      en: "Home",         fichier: "index.html"}
+  - {cle: recherche,    fr: "Recherche",    en: "Research",     fichier: "recherche.html"}
+  - {cle: publications, fr: "Publications", en: "Publications", fichier: "publications.html"}
+  - {cle: enseignement, fr: "Enseignement", en: "Teaching",     fichier: "enseignement.html"}
+  - {cle: cv,           fr: "CV",           en: "CV",           fichier: "cv.html"}
+  - {cle: contact,      fr: "Contact",      en: "Contact",      fichier: "contact.html"}
+
+t:
+  domaines:        {fr: "Domaines de recherche", en: "Research interests"}
+  dernieres_pub:   {fr: "Publications récentes", en: "Recent publications"}
+  toutes_pub:      {fr: "Toutes les publications", en: "All publications"}
+  citations:       {fr: "citations", en: "citations"}
+  citation:        {fr: "citation", en: "citation"}
+  citations_note:  {fr: "Nombre de citations selon Google Scholar, relevé le", en: "Citation counts from Google Scholar, as of"}
+  voir_scholar:    {fr: "Voir le profil Google Scholar", en: "View Google Scholar profile"}
+  lire:            {fr: "Lire l'article", en: "Read the paper"}
+  revue:           {fr: "Revue", en: "Journal"}
+  conference:      {fr: "Conférence", en: "Conference"}
+  rapport:         {fr: "Soumission NIST", en: "NIST submission"}
+  articles_lies:   {fr: "Articles liés", en: "Related papers"}
+  univ:            {fr: "Enseignement universitaire", en: "University teaching"}
+  encadrement:     {fr: "Encadrement et jurys", en: "Supervision and committees"}
+  secondaire:      {fr: "Enseignement secondaire", en: "Secondary teaching"}
+  supports:        {fr: "Supports", en: "Materials"}
+  aucun_support:   {fr: "Les supports de cours seront mis en ligne prochainement.", en: "Course materials will be posted soon."}
+  niveau:          {fr: "Niveau", en: "Level"}
+  volume:          {fr: "Volume", en: "Hours"}
+  telecharger_cv:  {fr: "Télécharger le CV complet (PDF, en français)", en: "Download the full CV (PDF, in French)"}
+  formation:       {fr: "Formation", en: "Education"}
+  experience:      {fr: "Expérience d'enseignement", en: "Teaching experience"}
+  activites:       {fr: "Activités de recherche", en: "Research activities"}
+  compl:           {fr: "Formations complémentaires", en: "Further training"}
+  competences:     {fr: "Compétences", en: "Skills"}
+  contact_intro:   {fr: "Pour une collaboration, une question sur mes travaux ou une invitation, écrivez-moi :", en: "For a collaboration, a question about my work or an invitation, please write to me:"}
+  ecrire:          {fr: "Écrire un e-mail", en: "Send an e-mail"}
+  adresse:         {fr: "Adresse professionnelle", en: "Work address"}
+  adresse_val:     {fr: "Laboratoire LACGAA, Faculté des Sciences et Techniques, Université Cheikh Anta Diop, Dakar, Sénégal", en: "LACGAA Laboratory, Faculty of Science and Technology, Cheikh Anta Diop University, Dakar, Senegal"}
+  ailleurs:        {fr: "Ailleurs sur le web", en: "Elsewhere online"}
+  maj:             {fr: "Dernière mise à jour", en: "Last updated"}
+  autre_langue:    {fr: "English", en: "Français"}
+  menu_bouton:     {fr: "Menu", en: "Menu"}
+  enseignement_note: {fr: "Enseignant de mathématiques depuis plus de dix ans, à l'université (en présentiel et à distance) et au lycée.", en: "Teaching mathematics for more than ten years, at university (on site and online) and in secondary school."}
+  recherche_intro_titre: {fr: "La cryptographie post-quantique, en bref", en: "Post-quantum cryptography in short"}

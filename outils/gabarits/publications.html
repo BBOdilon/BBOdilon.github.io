@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "macros.html" import article %}
+{% block contenu %}
+<h1>{{ titre_page }}</h1>
+<p class="chapeau">{{ pubs.articles|length }} publications · {{ total_citations }} {{ t.citations[lang] }} · h-index {{ h_index }}</p>
+<ol class="articles">
+{% for a in pubs.articles %}{{ article(a, loop.index, lang, t) }}{% endfor %}
+</ol>
+<p class="note">{{ t.citations_note[lang] }} {{ pubs.citations_maj }}. <a href="{{ scholar }}">{{ t.voir_scholar[lang] }}</a></p>
+{% endblock %}

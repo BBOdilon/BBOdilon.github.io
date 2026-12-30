@@ -1,0 +1,62 @@
+# =====================================================================
+#  PUBLICATIONS
+#  Pour ajouter un article : copiez un bloc complet (de "- titre:" jusqu'à
+#  la ligne avant le "- titre:" suivant), collez-le EN HAUT de la liste,
+#  puis modifiez les valeurs. L'ordre d'affichage est celui de ce fichier.
+#  Respectez l'alignement (2 espaces) et gardez les guillemets.
+#
+#  citations : nombre de citations Google Scholar (laisser vide si inconnu)
+#  lien      : page de l'article (DOI de préférence)
+#  type      : revue | conference | rapport
+# =====================================================================
+
+citations_maj: "30 décembre 2026"     # date du dernier relevé des citations
+
+articles:
+  - titre: "New Design and Efficient Implementation of the McEliece Cryptosystem from Quasi-Centrosymetric Goppa Code"
+    auteurs: "O. Ndiaye, M. Sow, B. O. Boidje"
+    publication: "CNRIA–InterSol 2025, LNICST vol. 671, Springer, pp. 180–191"
+    annee: 2025
+    type: conference
+    citations: ""
+    lien: "https://doi.org/10.1007/978-3-032-15154-4_14"
+
+  - titre: "A privacy-preserving code-based authentication protocol for Internet of Things"
+    auteurs: "N. Chikouche, P.-L. Cayrel, E. H. M. Mboup, B. O. Boidje"
+    publication: "The Journal of Supercomputing, vol. 75, no. 12, pp. 8231–8261"
+    annee: 2019
+    type: revue
+    citations: 53
+    lien: "https://doi.org/10.1007/s11227-019-03003-4"
+
+  - titre: "Quasi-dyadic Girault identification scheme"
+    auteurs: "B. O. Boidje, C. T. Gueye, G. N. Dione, J. B. Klamti"
+    publication: "Codes, Cryptology and Information Security (C2SI 2019), LNCS vol. 11445, Springer, pp. 307–321"
+    annee: 2019
+    type: conference
+    citations: 1
+    lien: "https://doi.org/10.1007/978-3-030-16458-4_18"
+
+  - titre: "DAGS: Reloaded — Revisiting dyadic key encapsulation"
+    auteurs: "G. Banegas, P. S. L. M. Barreto, B. O. Boidje, P.-L. Cayrel, G. N. Dione, K. Gaj, et al."
+    publication: "Code-Based Cryptography Workshop (CBC 2019), pp. 69–85"
+    annee: 2019
+    type: conference
+    citations: 11
+    lien: "https://eprint.iacr.org/2018/1203"
+
+  - titre: "DAGS: Key encapsulation using dyadic GS codes"
+    auteurs: "G. Banegas, P. S. L. M. Barreto, B. O. Boidje, P.-L. Cayrel, G. N. Dione, K. Gaj, et al."
+    publication: "Journal of Mathematical Cryptology, vol. 12, no. 4, pp. 221–239"
+    annee: 2018
+    type: revue
+    citations: 38
+    lien: "https://eprint.iacr.org/2017/1037"
+
+  - titre: "DAGS: Key encapsulation for dyadic GS codes"
+    auteurs: "G. Banegas, P. S. L. M. Barreto, B. O. Boidje, P.-L. Cayrel, G. N. Dione, K. Gaj, et al."
+    publication: "NIST Post-Quantum Cryptography Standardization, Round 1 submission"
+    annee: 2017
+    type: rapport
+    citations: 26
+    lien: "https://scholar.google.com/citations?view_op=view_citation&hl=fr&user=1w2eVOUAAAAJ&citation_for_view=1w2eVOUAAAAJ:Tyk-4Ss8FVUC"

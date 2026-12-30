@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block contenu %}
+<h1>{{ titre_page }}</h1>
+<p class="chapeau">{{ t.enseignement_note[lang] }}</p>
+
+<section class="bloc">
+  <h2>{{ t.univ[lang] }}</h2>
+  <ul class="cours">
+  {% for c in e.universite %}
+    <li class="cours-item">
+      <div class="cours-tete">
+        <h3>{{ c.intitule[lang] }}</h3>
+        <span class="annee">{{ c.annee }}</span>
+      </div>
+      <p class="lieu">{{ c.niveau[lang] }} — {{ c.etablissement }}</p>
+      {% if c.heures %}<p class="discret heures">{{ t.volume[lang] }} : {{ c.heures }}</p>{% endif %}
+      {% if c.supports %}
+      <ul class="supports">
+      {% for s in c.supports %}<li><a href="{{ racine }}{{ s.fichier }}" download>{{ s.nom }}</a></li>{% endfor %}
+      </ul>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+  {% if not supports_existent %}<p class="note">{{ t.aucun_support[lang] }}</p>{% endif %}
+</section>
+
+<section class="bloc">
+  <h2>{{ t.encadrement[lang] }}</h2>
+  <ul class="liste-simple">
+  {% for x in e.encadrement %}<li>{{ x[lang] }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section class="bloc">
+  <h2>{{ t.secondaire[lang] }}</h2>
+  <ul class="frise">
+  {% for s in e.secondaire %}
+    <li><span class="annee">{{ s.annee }}</span><div><strong>{{ s.poste[lang] }}</strong><br><span class="lieu">{{ s.etablissement }}</span></div></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block contenu %}
+<h1>{{ titre_page }}</h1>
+<p><a class="bouton bouton-plein" href="{{ racine }}{{ p.cv_pdf }}" download>{{ t.telecharger_cv[lang] }}</a></p>
+
+{% macro frise(items) %}
+<ul class="frise">
+{% for x in items %}
+  <li><span class="annee">{{ x.annee }}</span><div><strong>{{ x.titre[lang] }}</strong><br><span class="lieu">{{ x.lieu }}</span>{% if x.get("details") and x.details[lang] %}<br><span class="discret">{{ x.details[lang] }}</span>{% endif %}</div></li>
+{% endfor %}
+</ul>
+{% endmacro %}
+
+<section class="bloc"><h2>{{ t.formation[lang] }}</h2>{{ frise(c.formation) }}</section>
+<section class="bloc"><h2>{{ t.activites[lang] }}</h2>{{ frise(c.recherche) }}</section>
+<section class="bloc">
+  <h2>{{ t.experience[lang] }}</h2>
+  <ul class="frise">
+  {% for x in e.universite %}
+    <li><span class="annee">{{ x.annee }}</span><div><strong>{{ x.intitule[lang] }}</strong><br><span class="lieu">{{ x.etablissement }}</span></div></li>
+  {% endfor %}
+  {% for s in e.secondaire %}
+    <li><span class="annee">{{ s.annee }}</span><div><strong>{{ s.poste[lang] }}</strong><br><span class="lieu">{{ s.etablissement }}</span></div></li>
+  {% endfor %}
+  </ul>
+</section>
+<section class="bloc"><h2>{{ t.compl[lang] }}</h2>{{ frise(c.formations_complementaires) }}</section>
+<section class="bloc">
+  <h2>{{ t.competences[lang] }}</h2>
+  <dl class="competences">
+  {% for k in c.competences %}<dt>{{ k.nom[lang] }}</dt><dd>{{ k.valeur[lang] }}</dd>{% endfor %}
+  </dl>
+</section>
+{% endblock %}

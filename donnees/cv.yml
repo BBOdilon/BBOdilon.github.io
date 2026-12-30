@@ -1,0 +1,71 @@
+# =====================================================================
+#  CV : parcours affiché sur la page CV.
+#  Le CV complet en PDF est dans assets/docs/ (voir profil.yml).
+# =====================================================================
+
+formation:
+  - annee: "2015–"
+    titre:
+      fr: "Doctorat en sciences mathématiques, option cryptographie (en cours de finalisation)"
+      en: "PhD in mathematical sciences, cryptography (in final stage)"
+    lieu: "Université Cheikh Anta Diop, Dakar — LACGAA"
+    details:
+      fr: "Directeur de thèse : Pr Cheikh Thiécoumba Gueye."
+      en: "Supervisor: Prof. Cheikh Thiécoumba Gueye."
+  - annee: "2014–2015"
+    titre:
+      fr: "Master en sciences mathématiques, option cryptographie"
+      en: "MSc in mathematical sciences, cryptography"
+    lieu: "African Institute for Mathematical Sciences (AIMS-Sénégal), Mbour"
+    details:
+      fr: "Mémoire : McBits, cryptographie fondée sur les codes rapide et en temps constant. Encadrant : Pr Pierre-Louis Cayrel."
+      en: "Thesis: McBits, fast constant-time code-based cryptography. Supervisor: Prof. Pierre-Louis Cayrel."
+  - annee: "2003–2007"
+    titre:
+      fr: "DEUG, Licence et Maîtrise de mathématiques"
+      en: "Undergraduate degrees and Maîtrise in mathematics"
+    lieu: "Université d'Abobo-Adjamé (actuelle Université Nangui Abrogoua), Abidjan"
+    details: {fr: "", en: ""}
+
+recherche:
+  - annee: "2026"
+    titre:
+      fr: "Membre du comité d'organisation, Conference on Mathematical Foundations of Data Science and Algorithms"
+      en: "Organizing committee member, Conference on Mathematical Foundations of Data Science and Algorithms"
+    lieu: "University of Mines and Technology (UMaT), Tarkwa (Ghana)"
+
+  - annee: "2025"
+    titre:
+      fr: "Communication orale, CNRIA 2025"
+      en: "Talk, CNRIA 2025"
+    lieu: "Saint-Louis (Sénégal)"
+  - annee: "2018"
+    titre:
+      fr: "Stage de recherche : attaques par canaux auxiliaires"
+      en: "Research internship: side-channel attacks"
+    lieu: "Secure-IC, Rennes (France)"
+  - annee: "2017–2019"
+    titre:
+      fr: "Membre de l'équipe DAGS, processus de standardisation post-quantique du NIST"
+      en: "Member of the DAGS team, NIST post-quantum standardization process"
+    lieu: "Florida Atlantic University, George Mason University, Univ. Jean Monnet, UCAD"
+
+formations_complementaires:
+  - annee: "2026–"
+    titre:
+      fr: "DU Enseigner dans un établissement français à l'étranger"
+      en: "University diploma: Teaching in French schools abroad"
+    lieu: "Inspé Clermont Auvergne (à distance)"
+  - annee: "2026–"
+    titre:
+      fr: "Master Management des établissements d'enseignement et de la formation"
+      en: "MSc in Management of Educational Institutions"
+    lieu: "ENS d'Abidjan, en partenariat avec l'AUF (en ligne)"
+
+competences:
+  - nom: {fr: "Programmation", en: "Programming"}
+    valeur: {fr: "C, Python, Java, C#, HTML/CSS", en: "C, Python, Java, C#, HTML/CSS"}
+  - nom: {fr: "Outils", en: "Tools"}
+    valeur: {fr: "LaTeX, GeoGebra, Capytale, Pronote, Google Workspace, GNU/Linux", en: "LaTeX, GeoGebra, Capytale, Pronote, Google Workspace, GNU/Linux"}
+  - nom: {fr: "Langues", en: "Languages"}
+    valeur: {fr: "Français (langue maternelle), anglais (C1, courant et scientifique)", en: "French (native), English (C1, fluent and scientific)"}

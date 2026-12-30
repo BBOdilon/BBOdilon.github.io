@@ -1,0 +1,59 @@
+# =====================================================================
+#  PROFIL : informations générales affichées sur toutes les pages
+#  Chaque texte existe en deux langues : fr (français) et en (anglais).
+# =====================================================================
+
+nom: "Brice Odilon BOIDJE"
+email: "boidjebo@gmail.com"
+photo: "assets/img/photo.jpg"        # remplacer le fichier pour changer de photo
+cv_pdf: "assets/docs/CV_Brice_Odilon_Boidje.pdf"
+
+titre:
+  fr: "Doctorant en mathématiques — Cryptographie post-quantique"
+  en: "PhD candidate in mathematics — Post-quantum cryptography"
+
+affiliation:
+  fr: "Laboratoire LACGAA, Université Cheikh Anta Diop de Dakar (UCAD), Sénégal"
+  en: "LACGAA Laboratory, Cheikh Anta Diop University of Dakar (UCAD), Senegal"
+
+# Liens : laissez l'adresse vide ("") pour masquer un lien.
+liens:
+  - nom: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=1w2eVOUAAAAJ"
+  - nom: "Academia"
+    url: ""                              # à compléter : https://....academia.edu/...
+  - nom: "E-mail"
+    url: "mailto:boidjebo@gmail.com"
+
+presentation:
+  fr: >-
+    Je suis doctorant au Laboratoire d'Algèbre, de Cryptographie, de Géométrie
+    Algébrique et Applications (LACGAA) de l'Université Cheikh Anta Diop de Dakar.
+    Mes travaux portent sur la cryptographie post-quantique fondée sur les codes
+    correcteurs d'erreurs : réduire la taille des clés grâce à des codes structurés,
+    étudier leur sécurité et les implémenter efficacement. Je suis coauteur de DAGS,
+    schéma d'encapsulation de clés soumis au processus de standardisation
+    post-quantique du NIST. J'enseigne les mathématiques depuis plus de dix ans,
+    à l'université et au lycée.
+  en: >-
+    I am a PhD candidate at the Laboratory of Algebra, Cryptography, Algebraic
+    Geometry and Applications (LACGAA) of Cheikh Anta Diop University in Dakar.
+    My work focuses on code-based post-quantum cryptography: reducing key sizes
+    with structured codes, studying their security and implementing them
+    efficiently. I am a co-author of DAGS, a key encapsulation mechanism submitted
+    to the NIST post-quantum standardization process. I have been teaching
+    mathematics for more than ten years, at university and secondary level.
+
+domaines:
+  - fr: "Cryptographie post-quantique"
+    en: "Post-quantum cryptography"
+  - fr: "Cryptographie fondée sur les codes correcteurs"
+    en: "Code-based cryptography"
+  - fr: "Cryptosystèmes de McEliece et Niederreiter"
+    en: "McEliece and Niederreiter cryptosystems"
+  - fr: "Codes de Goppa et codes quasi-dyadiques"
+    en: "Goppa and quasi-dyadic codes"
+  - fr: "Schémas d'identification et d'authentification"
+    en: "Identification and authentication schemes"
+  - fr: "Implémentation efficace et en temps constant"
+    en: "Efficient and constant-time implementation"

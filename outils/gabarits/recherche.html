@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "macros.html" import article %}
+{% block contenu %}
+<h1>{{ titre_page }}</h1>
+<section class="bloc encadre">
+  <h2>{{ t.recherche_intro_titre[lang] }}</h2>
+  <p>{{ r.introduction[lang] }}</p>
+</section>
+{% for th in r.themes %}
+<section class="bloc theme">
+  <h2>{{ th.titre[lang] }}</h2>
+  <p>{{ th.texte[lang] }}</p>
+  {% if th.publications %}
+  <h3 class="petit-titre">{{ t.articles_lies[lang] }}</h3>
+  <ul class="liste-simple">
+  {% for n in th.publications %}{% set a = pubs.articles[n-1] %}
+    <li>{% if a.lien %}<a href="{{ a.lien }}">{{ a.titre }}</a>{% else %}{{ a.titre }}{% endif %} <span class="discret">({{ a.annee }})</span></li>
+  {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+{% endfor %}
+{% endblock %}

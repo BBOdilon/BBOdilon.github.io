@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titre_page }} — {{ p.nom }}</title>
+<meta name="description" content="{{ p.titre[lang] }}. {{ p.affiliation[lang] }}.">
+<meta name="author" content="{{ p.nom }}">
+<meta property="og:title" content="{{ p.nom }}">
+<meta property="og:description" content="{{ p.titre[lang] }}">
+<meta property="og:image" content="{{ racine }}{{ p.photo }}">
+<link rel="alternate" hreflang="fr" href="{{ lien_fr }}">
+<link rel="alternate" hreflang="en" href="{{ lien_en }}">
+<link rel="stylesheet" href="{{ racine }}assets/css/style.css">
+<link rel="icon" href="{{ racine }}assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="evitement" href="#contenu">{{ 'Aller au contenu' if lang == 'fr' else 'Skip to content' }}</a>
+<header class="entete">
+  <div class="entete-interne">
+    <a class="marque" href="{{ prefixe }}index.html">{{ p.nom }}</a>
+    <a class="langue" href="{{ lien_autre }}" hreflang="{{ autre }}" lang="{{ autre }}">{{ t.autre_langue[lang] }}</a>
+    <nav class="nav-large" aria-label="{{ 'Navigation principale' if lang == 'fr' else 'Main navigation' }}">
+      <ul>
+      {% for m in menu %}
+        <li><a href="{{ prefixe }}{{ m.fichier }}"{% if m.cle == page %} aria-current="page"{% endif %}>{{ m[lang] }}</a></li>
+      {% endfor %}
+      </ul>
+    </nav>
+    <details class="menu">
+      <summary>{{ t.menu_bouton[lang] }}</summary>
+      <nav aria-label="{{ 'Navigation principale' if lang == 'fr' else 'Main navigation' }}">
+        <ul>
+        {% for m in menu %}
+          <li><a href="{{ prefixe }}{{ m.fichier }}"{% if m.cle == page %} aria-current="page"{% endif %}>{{ m[lang] }}</a></li>
+        {% endfor %}
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="contenu" class="contenu">
+{% block contenu %}{% endblock %}
+</main>
+<footer class="pied">
+  <p>© {{ annee_courante }} {{ p.nom }} · <a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+  <p class="discret">{{ t.maj[lang] }} : {{ date_maj[lang] }}</p>
+</footer>
+</body>
+</html>

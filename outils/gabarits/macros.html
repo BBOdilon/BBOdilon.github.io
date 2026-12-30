@@ -1,0 +1,14 @@
+{% macro article(a, n, lang, t, cite=True) -%}
+<li class="article">
+  <div class="article-tete">
+    <span class="annee">{{ a.annee }}</span>
+    <span class="etiquette">{{ t[a.type][lang] }}</span>
+    {% if cite and a.citations not in ('', None) %}
+    <span class="cit">{{ a.citations }} {{ t.citation[lang] if a.citations|int == 1 else t.citations[lang] }}</span>
+    {% endif %}
+  </div>
+  <h3 class="article-titre">{% if a.lien %}<a href="{{ a.lien }}">{{ a.titre }}</a>{% else %}{{ a.titre }}{% endif %}</h3>
+  <p class="auteurs">{{ a.auteurs | souligner_nom }}</p>
+  <p class="lieu">{{ a.publication }}</p>
+</li>
+{%- endmacro %}

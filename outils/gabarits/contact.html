@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block contenu %}
+<h1>{{ titre_page }}</h1>
+<section class="bloc">
+  <p class="chapeau">{{ t.contact_intro[lang] }}</p>
+  <p class="courriel"><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+  <p><a class="bouton bouton-plein" href="mailto:{{ p.email }}">{{ t.ecrire[lang] }}</a></p>
+</section>
+<section class="bloc">
+  <h2>{{ t.adresse[lang] }}</h2>
+  <p>{{ t.adresse_val[lang] }}</p>
+</section>
+<section class="bloc">
+  <h2>{{ t.ailleurs[lang] }}</h2>
+  <ul class="liens">
+  {% for l in p.liens if l.url and not l.url.startswith('mailto:') %}<li><a class="bouton" href="{{ l.url }}">{{ l.nom }}</a></li>{% endfor %}
+  </ul>
+</section>
+{% endblock %}
