@@ -40,4 +40,14 @@
   {% endfor %}
   </ul>
 </section>
+{% if e.get('examens') %}
+<section class="bloc">
+  <h2>{{ t.examens[lang] }}</h2>
+  <ul class="frise">
+  {% for x in e.examens %}
+    <li><span class="annee">{{ x.annee }}</span><div>{{ x[lang] }}</div></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
 {% endblock %}

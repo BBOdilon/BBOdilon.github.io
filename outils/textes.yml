@@ -24,6 +24,7 @@ t:
   univ:            {fr: "Enseignement universitaire", en: "University teaching"}
   encadrement:     {fr: "Encadrement et jurys", en: "Supervision and committees"}
   secondaire:      {fr: "Enseignement secondaire", en: "Secondary teaching"}
+  examens:         {fr: "Examens nationaux", en: "National examinations"}
   supports:        {fr: "Supports", en: "Materials"}
   aucun_support:   {fr: "Les supports de cours seront mis en ligne prochainement.", en: "Course materials will be posted soon."}
   niveau:          {fr: "Niveau", en: "Level"}

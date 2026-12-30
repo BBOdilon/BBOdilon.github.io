@@ -134,9 +134,9 @@ encadrement:
 
 secondaire:
   - poste:
-      fr: "Professeur de mathématiques"
-      en: "Mathematics teacher"
-    etablissement: "Lycée Français d'Abatta, Abidjan (réseau AEFE)"
+      fr: "Professeur de mathématiques (Seconde, spécialité de Première, une classe de collège)"
+      en: "Mathematics teacher (Year 11, Year 12 specialty, one lower-secondary class)"
+    etablissement: "Lycée Français d'Abatta, Abidjan"
     annee: "2026–"
   - poste:
       fr: "Professeur de mathématiques et NSI (spécialités de 1re et Terminale)"
@@ -153,3 +153,14 @@ secondaire:
       en: "Mathematics and digital science teacher (lower secondary)"
     etablissement: "Institution Sainte Jeanne d'Arc, Dakar (réseau AEFE)"
     annee: "2020–2023"
+
+examens:
+  - annee: "2026"
+    fr: "Correcteur de l'épreuve écrite de spécialité mathématiques, baccalauréat général"
+    en: "Examiner, written mathematics specialty exam, French general baccalauréat"
+  - annee: "2025"
+    fr: "Correcteur de l'épreuve écrite de mathématiques, baccalauréat général, centres étrangers d'Afrique de l'Ouest"
+    en: "Examiner, written mathematics exam, French general baccalauréat, West Africa centres"
+  - annee: "2025"
+    fr: "Membre du jury de délibération (1er et 2nd groupes), baccalauréat technologique, centres étrangers d'Afrique de l'Ouest"
+    en: "Member of the awarding board, French technological baccalauréat, West Africa centres"
