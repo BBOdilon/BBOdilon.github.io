@@ -13,7 +13,7 @@
         <span class="annee">{{ c.annee }}</span>
       </div>
       <p class="lieu">{{ c.niveau[lang] }} — {{ c.etablissement }}</p>
-      {% set h = c.heures[lang] if c.heures is mapping else c.heures %}{% if h %}<p class="discret heures">{{ t.volume[lang] }} : {{ h }}</p>{% endif %}
+      {% set h = c.heures[lang] if c.heures is mapping else c.heures %}{% if h %}<p class="discret heures">{{ t.volume[lang] }}{{ ' :' if lang == 'fr' else ':' }} {{ h }}</p>{% endif %}
       {% if c.supports %}
       <ul class="supports">
       {% for s in c.supports %}<li><a href="{{ racine }}{{ s.fichier }}" download>{{ s.nom }}</a></li>{% endfor %}
